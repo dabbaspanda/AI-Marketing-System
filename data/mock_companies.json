@@ -1,0 +1,127 @@
+[
+  {
+    "id": "tc001",
+    "name": "TechCorp Solutions",
+    "industry": "Retail Technology",
+    "size": "500-1000 employees",
+    "revenue": "$50-100M",
+    "location": "San Francisco, CA",
+    "founded": 2018,
+    "description": "Leading provider of e-commerce analytics and customer insights platform for mid-market retailers.",
+    "website": "https://techcorp-solutions.com",
+    "recent_news": [
+      {
+        "title": "TechCorp Reports 15% Customer Churn Rate in Q3",
+        "date": "2025-10-01",
+        "summary": "Company struggles with customer retention despite product improvements"
+      },
+      {
+        "title": "TechCorp Raises $25M Series B for AI Analytics Expansion",
+        "date": "2025-09-15",
+        "summary": "Funding will focus on improving customer experience and reducing churn"
+      }
+    ],
+    "technology_stack": [
+      "Salesforce CRM",
+      "Google Analytics",
+      "Mixpanel",
+      "Basic sentiment analysis tools"
+    ],
+    "pain_points": [
+      "High customer churn rate (15%)",
+      "Limited customer sentiment analysis",
+      "Fragmented customer data sources",
+      "Reactive customer service approach"
+    ],
+    "business_priorities": [
+      "Reduce customer churn",
+      "Improve customer satisfaction scores",
+      "Enhance predictive analytics capabilities",
+      "Better understand customer sentiment"
+    ]
+  },
+  {
+    "id": "hc002", 
+    "name": "HealthFirst Medical Group",
+    "industry": "Healthcare",
+    "size": "1000-2500 employees",
+    "revenue": "$200-500M",
+    "location": "Boston, MA",
+    "founded": 2012,
+    "description": "Regional healthcare provider focusing on patient experience and digital health solutions.",
+    "website": "https://healthfirst-medical.com",
+    "recent_news": [
+      {
+        "title": "HealthFirst Faces Patient Satisfaction Challenges",
+        "date": "2025-10-05",
+        "summary": "Recent surveys show declining patient satisfaction scores"
+      },
+      {
+        "title": "HealthFirst Invests $10M in Digital Patient Experience",
+        "date": "2025-09-20",
+        "summary": "Initiative aims to improve patient feedback collection and response"
+      }
+    ],
+    "technology_stack": [
+      "Epic EHR",
+      "Microsoft Teams",
+      "Basic patient surveys",
+      "Manual feedback collection"
+    ],
+    "pain_points": [
+      "Declining patient satisfaction scores",
+      "Manual patient feedback collection",
+      "Slow response to patient concerns", 
+      "Limited social media monitoring",
+      "Fragmented patient communication channels"
+    ],
+    "business_priorities": [
+      "Improve patient satisfaction scores",
+      "Automate patient feedback collection",
+      "Monitor online reputation",
+      "Enhance patient communication"
+    ]
+  },
+  {
+    "id": "fs003",
+    "name": "NextGen Financial Services", 
+    "industry": "Financial Technology",
+    "size": "200-500 employees",
+    "revenue": "$25-50M",
+    "location": "Austin, TX",
+    "founded": 2020,
+    "description": "Digital-first financial services company providing personal banking and investment solutions.",
+    "website": "https://nextgen-financial.com",
+    "recent_news": [
+      {
+        "title": "NextGen Financial Experiences Social Media Crisis",
+        "date": "2025-09-28",
+        "summary": "Negative customer reviews spread across social platforms following service outage"
+      },
+      {
+        "title": "NextGen Financial Launches New Mobile App",
+        "date": "2025-09-10", 
+        "summary": "Company focuses on improving digital customer experience"
+      }
+    ],
+    "technology_stack": [
+      "Zendesk Customer Service",
+      "Hootsuite Social Media",
+      "Google Analytics",
+      "Manual reputation monitoring"
+    ],
+    "pain_points": [
+      "Recent social media reputation crisis",
+      "Manual social media monitoring",
+      "Slow response to customer issues online",
+      "Limited brand sentiment tracking",
+      "Reactive crisis management approach"
+    ],
+    "business_priorities": [
+      "Restore brand reputation",
+      "Implement proactive social monitoring",
+      "Improve crisis response time",
+      "Better understand customer sentiment across channels"
+    ]
+  }
+]

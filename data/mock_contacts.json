@@ -1,0 +1,95 @@
+[
+  {
+    "company_id": "tc001",
+    "contacts": [
+      {
+        "id": "tc001_c001",
+        "name": "Sarah Johnson",
+        "title": "Chief Marketing Officer",
+        "email": "s.johnson@techcorp-solutions.com",
+        "linkedin": "https://linkedin.com/in/sarahjohnson-cmo",
+        "tenure": "2 years",
+        "department": "Marketing",
+        "seniority": "C-level",
+        "decision_authority": "High",
+        "background": "Former VP Marketing at RetailTech Inc., expertise in customer analytics and retention strategies",
+        "recent_activity": "Posted about customer retention challenges on LinkedIn last week"
+      },
+      {
+        "id": "tc001_c002", 
+        "name": "David Chen",
+        "title": "VP Customer Experience",
+        "email": "d.chen@techcorp-solutions.com",
+        "linkedin": "https://linkedin.com/in/davidchen-cx",
+        "tenure": "3 years",
+        "department": "Customer Experience",
+        "seniority": "VP-level",
+        "decision_authority": "High",
+        "background": "15 years in CX, specializes in customer journey optimization and satisfaction metrics",
+        "recent_activity": "Commented on CX industry trends and AI-powered customer insights"
+      }
+    ]
+  },
+  {
+    "company_id": "hc002",
+    "contacts": [
+      {
+        "id": "hc002_c001",
+        "name": "Dr. Maria Rodriguez",
+        "title": "Chief Patient Experience Officer",
+        "email": "m.rodriguez@healthfirst-medical.com", 
+        "linkedin": "https://linkedin.com/in/mariarodriguez-cxo",
+        "tenure": "4 years",
+        "department": "Patient Experience",
+        "seniority": "C-level",
+        "decision_authority": "High",
+        "background": "Former Director of Patient Relations at MedCenter Health, PhD in Healthcare Administration",
+        "recent_activity": "Speaking at upcoming Patient Experience Conference about digital transformation"
+      },
+      {
+        "id": "hc002_c002",
+        "name": "James Wilson",
+        "title": "Director of Digital Health Strategy",
+        "email": "j.wilson@healthfirst-medical.com",
+        "linkedin": "https://linkedin.com/in/jameswilson-digitalhealth",
+        "tenure": "1.5 years",
+        "department": "Strategy",
+        "seniority": "Director-level", 
+        "decision_authority": "Medium",
+        "background": "Healthcare technology consultant, expert in patient engagement platforms",
+        "recent_activity": "Published article on healthcare social listening and patient sentiment analysis"
+      }
+    ]
+  },
+  {
+    "company_id": "fs003",
+    "contacts": [
+      {
+        "id": "fs003_c001",
+        "name": "Alex Thompson",
+        "title": "Chief Marketing Officer",
+        "email": "a.thompson@nextgen-financial.com",
+        "linkedin": "https://linkedin.com/in/alexthompson-fintech",
+        "tenure": "1 year",
+        "department": "Marketing",
+        "seniority": "C-level",
+        "decision_authority": "High",
+        "background": "Former Marketing Director at FinTech Innovations, specializes in digital marketing and brand management",
+        "recent_activity": "Posted about crisis management and social media monitoring challenges"
+      },
+      {
+        "id": "fs003_c002",
+        "name": "Emily Foster",
+        "title": "VP Customer Success",
+        "email": "e.foster@nextgen-financial.com",
+        "linkedin": "https://linkedin.com/in/emilyfoster-customersuccess",
+        "tenure": "2.5 years",
+        "department": "Customer Success",
+        "seniority": "VP-level",
+        "decision_authority": "High", 
+        "background": "10 years in financial services customer experience, expert in customer feedback and retention",
+        "recent_activity": "Shared concerns about managing customer sentiment during service disruptions"
+      }
+    ]
+  }
+]
