@@ -86,7 +86,3 @@ lucidya-ai-marketing-system/
 ## Architecture
 
 - **High-Level Architecture**: See `docs/architecture.md` for system design, workflow, and key considerations
-- **System Structure**: See `docs/system-structure.md` for detailed structural decisions and rationale
-- **Technical Specifications**: See `docs/technical-specifications.md` for detailed implementation code examples
-- **Requirements Compliance**: See `docs/requirements-compliance.md` for requirement mapping and verification
-- **Prototype Summary**: See `docs/prototype-summary.md` for complete implementation details and results
